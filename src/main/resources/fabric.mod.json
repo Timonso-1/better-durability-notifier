@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "betterdurabilitynotifier",
+  "version": "${version}",
+  "name": "BetterDurabilityNotifier",
+  "description": "Warns you about low item durability with action bar messages, on-screen titles and sounds.",
+  "authors": ["Timonso"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/betterdurabilitynotifier/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      { "adapter": "kotlin", "value": "de.timonso.betterdurabilitynotifier.client.BetterdurabilitynotifierClient" }
+    ],
+    "modmenu": [
+      { "adapter": "kotlin", "value": "de.timonso.betterdurabilitynotifier.client.modmenu.ModMenuIntegration" }
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-language-kotlin": ">=${kotlin_loader_version}",
+    "fabric-api": "*",
+    "java": ">=25",
+    "minecraft": "~${minecraft_version}"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
