@@ -6,7 +6,7 @@
   "description": "Warns you about low item durability with action bar messages, on-screen titles and sounds.",
   "authors": ["Timonso"],
   "contact": {},
-  "license": "All-Rights-Reserved",
+  "license": "GPL-3.0-only",
   "icon": "assets/betterdurabilitynotifier/icon.png",
   "environment": "client",
   "entrypoints": {
