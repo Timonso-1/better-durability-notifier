@@ -70,6 +70,6 @@ tasks {
     }
 
     jar {
-        from("LICENSE.txt") { rename { "LICENSE_betterdurabilitynotifier.txt" } }
+        from("LICENSE") { rename { "${it}_betterdurabilitynotifier" } }
     }
 }

@@ -27,4 +27,4 @@ The jar ends up in `build/libs`.
 
 ## License
 
-All rights reserved, see [LICENSE.txt](LICENSE.txt).
+[GPL-3.0](LICENSE)
